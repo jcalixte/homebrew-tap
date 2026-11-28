@@ -1,6 +1,6 @@
 cask "cran" do
-  version "1.0.1"
-  sha256 "3e290501464b3cbc8ed1b89da0483fe4eb65b77e625537cc2702561c02002816"
+  version "1.1.0"
+  sha256 "4e4d330f543e0aa68199fed0b5502c274c2634c1896c0cc79a433c44bbf1af24"
 
   url "https://github.com/jcalixte/cran/releases/download/v#{version}/Cran-#{version}.zip",
       verified: "github.com/jcalixte/cran/"
