@@ -2,8 +2,7 @@ cask "cran" do
   version "1.2.0"
   sha256 "a0b3f75691096c5bdc495a6bcf6a9a48ffdfe0c8b30f4a3f8a1bce4445e108e5"
 
-  url "https://github.com/jcalixte/cran/releases/download/v#{version}/Cran-#{version}.zip",
-      verified: "github.com/jcalixte/cran/"
+  url "https://github.com/jcalixte/cran/releases/download/v#{version}/Cran-#{version}.zip"
   name "Cran"
   desc "Keyboard-driven screenshots, compressed before they are handed over"
   homepage "https://github.com/jcalixte/cran"

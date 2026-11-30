@@ -2,8 +2,7 @@ cask "starkit" do
   version "0.4.0"
   sha256 "06b5fc65ad0c1ec7335696cab48951e51720da7d75fd138f1861c06fd1701be9"
 
-  url "https://github.com/jcalixte/starkit/releases/download/v#{version}/Starkit-#{version}.zip",
-      verified: "github.com/jcalixte/starkit/"
+  url "https://github.com/jcalixte/starkit/releases/download/v#{version}/Starkit-#{version}.zip"
   name "Starkit"
   desc "Keyboard-summoned launcher for personal automations, written in Gleam"
   homepage "https://github.com/jcalixte/starkit"
