@@ -1,6 +1,6 @@
 cask "apoena-store" do
-  version "0.1.0"
-  sha256 "177fe50639521a99b956930560928f14a592023fe0a091b3b929981505b3e5b7"
+  version "0.1.1"
+  sha256 "4e3f476c7d85ecc5339aa3d84e8c85d81d049469b414fbb18f7986fc1213b410"
 
   url "https://github.com/jcalixte/apoena-store/releases/download/v#{version}/ApoenaStore-#{version}.zip"
   name "Apoena Store"
