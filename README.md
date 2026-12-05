@@ -1,7 +1,27 @@
 # homebrew-tap
 
-Personal Homebrew tap. Currently ships:
+Personal Homebrew tap.
 
+## Get the Apoena Store
+
+The Apoena Store lists everything in this tap, explains each app before you install it, and
+shows what changed in every version you skip before you update.
+
+```sh
+brew install --cask jcalixte/tap/apoena-store
+```
+
+Without Homebrew, download `ApoenaStore-<version>.zip` from the
+[latest release](https://github.com/jcalixte/apoena-store/releases/latest), unzip it and move
+`Apoena Store.app` to Applications. It is notarized, so it opens without a warning, and it
+shows how to install Homebrew, which it uses for everything else.
+
+## What it ships
+
+- **[Apoena Store](https://github.com/jcalixte/apoena-store)** (cask) — a catalog of this
+  tap, with release notes for every version between yours and the latest.
+- **[Cran](https://github.com/jcalixte/cran)** (cask) — keyboard-driven screenshots,
+  compressed before they are handed over.
 - **[tinyimg](https://github.com/jcalixte/tinyimg)** — losslessly optimize PNG
   and JPG images with a minimal terminal UI.
 - **[printboard](https://github.com/jcalixte/board-setup)** — print the Enabler
@@ -26,6 +46,10 @@ That command auto-taps `jcalixte/homebrew-tap` and installs the formula.
   `/usr/local/bin` on Intel)
 - Runtime dependencies: `erlang`, `oxipng`, `jpeg-turbo` (provides `jpegtran`)
 - Build-time dependency: `gleam`
+
+## Icons
+
+`icons/<token>.png`, 512 × 512, is the icon the Apoena Store shows on a cask's card.
 
 ## Upgrading
 
