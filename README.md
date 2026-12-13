@@ -31,6 +31,8 @@ shows how to install Homebrew, which it uses for everything else.
   launcher for personal automations, written in Gleam. Notarized, so it opens
   without the right-click-open dance. Needs `bun` on your `PATH`;
   `brew info --cask starkit` says why it is not a dependency.
+- **[Pororoca](https://github.com/jcalixte/pororoca-mac)** (cask) — podcast player that also
+  reads articles. Needs only your atproto handle: it reads your Subscriptions from your PDS.
 
 ## Install
 
