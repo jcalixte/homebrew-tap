@@ -33,9 +33,6 @@ shows how to install Homebrew, which it uses for everything else.
   `brew info --cask starkit` says why it is not a dependency.
 - **[Pororoca](https://github.com/jcalixte/pororoca-mac)** (cask) — podcast player that also
   reads articles. Needs only your atproto handle: it reads your Subscriptions from your PDS.
-- **[Fail Well](https://github.com/jcalixte/failwell-mac)** (cask) — menu bar timer that
-  compares planned steps and estimates with what actually ran. Opens with ⌃⌥⌘F; no
-  permission to grant.
 
 ## Install
 
